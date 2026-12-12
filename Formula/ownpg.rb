@@ -13,11 +13,11 @@ class Ownpg < Formula
   if OS.linux?
     if Hardware::CPU.arm?
       url "https://github.com/devops-infinity/ownpg-releases/releases/download/v1.0.0/ownpg-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "1d8993bf0b79aeb4491e7c14b73e2965588ec378703b31911e7b85670b793703"
+      sha256 "6fefc0b999ed6a45bc9b5998c712bf519bd6aa6561a5b06605f44931173f5004"
     end
     if Hardware::CPU.intel?
       url "https://github.com/devops-infinity/ownpg-releases/releases/download/v1.0.0/ownpg-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "031a5dd910b4a796172b29a5635abd2733ed06975e6d23c151451243b26cf56f"
+      sha256 "da965f6c89aceb1bfdfa73ba0beb5596f03162dd45ccf037e44cd1861a5f3cbd"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
