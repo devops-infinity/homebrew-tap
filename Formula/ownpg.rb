@@ -1,25 +1,23 @@
 class Ownpg < Formula
   desc "OwnPG serves PostgreSQL DBA tools to AI clients over the Model Context Protocol, one database and one schema per run"
   homepage "https://github.com/devops-infinity/ownpg-releases"
-  version "0.1.2"
+  version "1.0.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/devops-infinity/ownpg-releases/releases/download/v0.1.2/ownpg-aarch64-apple-darwin.tar.gz"
-      sha256 "b56b6e6d8aa2e3f567a5b71dbf7c08e3c738aea950b5c1712e60ced9d9d1d249"
+      url "https://github.com/devops-infinity/ownpg-releases/releases/download/v1.0.0/ownpg-aarch64-apple-darwin.tar.gz"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/devops-infinity/ownpg-releases/releases/download/v0.1.2/ownpg-x86_64-apple-darwin.tar.gz"
-      sha256 "b5fa2c814bde9a4d201617175658f9fe7c4cbbe303a772f5ef6f077d13052834"
+      url "https://github.com/devops-infinity/ownpg-releases/releases/download/v1.0.0/ownpg-x86_64-apple-darwin.tar.gz"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/devops-infinity/ownpg-releases/releases/download/v0.1.2/ownpg-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "831243ef6f060063d7dbc2bee8506de6513696698bb6e75c237b49ddcc40d173"
+      url "https://github.com/devops-infinity/ownpg-releases/releases/download/v1.0.0/ownpg-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "1d8993bf0b79aeb4491e7c14b73e2965588ec378703b31911e7b85670b793703"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/devops-infinity/ownpg-releases/releases/download/v0.1.2/ownpg-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "993d914adad7cb22eb14863391393c15d65064cf710b17acb706f95ac96fbc45"
+      url "https://github.com/devops-infinity/ownpg-releases/releases/download/v1.0.0/ownpg-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "031a5dd910b4a796172b29a5635abd2733ed06975e6d23c151451243b26cf56f"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
