@@ -5,21 +5,21 @@ class Ownpg < Formula
   if OS.mac?
     if Hardware::CPU.arm?
       url "https://github.com/devops-infinity/ownpg-releases/releases/download/v1.0.0/ownpg-aarch64-apple-darwin.tar.gz"
-      sha256 "424627fc08f3a1e3c9c7adf198f4bdb139505599bfb4697f2b59bd0a7e96faab"
+      sha256 "908d8af8e1dd0cfbb9f327771a7752c4563caeb0d43104563c70ec0a9b62bbe6"
     end
     if Hardware::CPU.intel?
       url "https://github.com/devops-infinity/ownpg-releases/releases/download/v1.0.0/ownpg-x86_64-apple-darwin.tar.gz"
-      sha256 "e398a3101e5070b8beb846a977a46b319e59a60fee609bd2e2e0b577945ea10b"
+      sha256 "8c92996abf3d4c5c443eb710a4a5de7229f4fbacaf009194b293c961d04b3619"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
       url "https://github.com/devops-infinity/ownpg-releases/releases/download/v1.0.0/ownpg-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "f0e63ae20ba256d618e0cedf7a81485b372a96ba88485eee1bdfe42112b1c243"
+      sha256 "5d75476e35ee2f70d7925419229805f3404b8259122762e5d5eae072c2297396"
     end
     if Hardware::CPU.intel?
       url "https://github.com/devops-infinity/ownpg-releases/releases/download/v1.0.0/ownpg-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "9b7eddc9647a62190db695014a076eebb0f5a08a77b5bf8bd687f2ec640aa152"
+      sha256 "9935b93d9e5a1605ad30716b6179f1913c3cfaed4d7806c4ba18f076154218e7"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
