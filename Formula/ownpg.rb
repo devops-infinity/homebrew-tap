@@ -1,25 +1,25 @@
 class Ownpg < Formula
-  desc "OwnPG serves PostgreSQL DBA tools to AI clients over the Model Context Protocol, one database and one schema per run"
+  desc "OwnPG serves PostgreSQL DBA tools to AI clients over the Model Context Protocol, for the full life of a database"
   homepage "https://github.com/devops-infinity/ownpg-releases"
-  version "4.0.0"
+  version "5.0.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/devops-infinity/ownpg-releases/releases/download/v4.0.0/ownpg-aarch64-apple-darwin.tar.gz"
-      sha256 "db42c5f4e0b08cb8c08e68a297f4c795d66430f1c1d0c2cd57552c1967ea8dca"
+      url "https://github.com/devops-infinity/ownpg-releases/releases/download/v5.0.0/ownpg-aarch64-apple-darwin.tar.gz"
+      sha256 "ca2cfc6f0b53e53c4dcdf2c3983baa1c0d7d0ef03de580282907b44f3ab24979"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/devops-infinity/ownpg-releases/releases/download/v4.0.0/ownpg-x86_64-apple-darwin.tar.gz"
-      sha256 "db31a71e9357fc5446c0d436a35fe1c9c28945bfa38cced7f28cac6c1a0c0fea"
+      url "https://github.com/devops-infinity/ownpg-releases/releases/download/v5.0.0/ownpg-x86_64-apple-darwin.tar.gz"
+      sha256 "e39e19d1a8e2fb3eb4c1d0f4214409de05c78efd3953a1c85c5d8086a7122a04"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/devops-infinity/ownpg-releases/releases/download/v4.0.0/ownpg-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "7c6062b22035bdddb173e6417e696e0629cdc6a5af35677b66ea7efc287294d2"
+      url "https://github.com/devops-infinity/ownpg-releases/releases/download/v5.0.0/ownpg-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "669986db659e569faca56d51cbdea4e8356cf541df14670ebb1169c49f1237ca"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/devops-infinity/ownpg-releases/releases/download/v4.0.0/ownpg-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "6874026bd014e3576cd9dc20a69aa65f18b5e7834f3ade216078b086c435b43d"
+      url "https://github.com/devops-infinity/ownpg-releases/releases/download/v5.0.0/ownpg-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "9e6344e0c14789fe3da56d24d0a83cb7c88fa3d1694ebe1b305d08ce11a3aeb8"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
