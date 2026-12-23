@@ -1,25 +1,25 @@
 class Ownpg < Formula
   desc "OwnPG serves PostgreSQL DBA tools to AI clients over the Model Context Protocol, for the full life of a database"
   homepage "https://github.com/devops-infinity/ownpg-releases"
-  version "5.0.0"
+  version "6.0.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/devops-infinity/ownpg-releases/releases/download/v5.0.0/ownpg-aarch64-apple-darwin.tar.gz"
-      sha256 "ca2cfc6f0b53e53c4dcdf2c3983baa1c0d7d0ef03de580282907b44f3ab24979"
+      url "https://github.com/devops-infinity/ownpg-releases/releases/download/v6.0.0/ownpg-aarch64-apple-darwin.tar.gz"
+      sha256 "100e5794f1528e7ff69d6c851f283a159a97cb2b285f64d55986724a0709059f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/devops-infinity/ownpg-releases/releases/download/v5.0.0/ownpg-x86_64-apple-darwin.tar.gz"
-      sha256 "e39e19d1a8e2fb3eb4c1d0f4214409de05c78efd3953a1c85c5d8086a7122a04"
+      url "https://github.com/devops-infinity/ownpg-releases/releases/download/v6.0.0/ownpg-x86_64-apple-darwin.tar.gz"
+      sha256 "c31c20123c9812859e6890c976d8fc22507ff32647ddfb50047daafb24c830e7"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/devops-infinity/ownpg-releases/releases/download/v5.0.0/ownpg-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "669986db659e569faca56d51cbdea4e8356cf541df14670ebb1169c49f1237ca"
+      url "https://github.com/devops-infinity/ownpg-releases/releases/download/v6.0.0/ownpg-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "99fd4f822f7a38e6d94543bbf21911c6e343f13c3718228221b0c90d27baf12d"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/devops-infinity/ownpg-releases/releases/download/v5.0.0/ownpg-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "9e6344e0c14789fe3da56d24d0a83cb7c88fa3d1694ebe1b305d08ce11a3aeb8"
+      url "https://github.com/devops-infinity/ownpg-releases/releases/download/v6.0.0/ownpg-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "950233047b1eebc97610aa601466c350b5a56613b1b905a51bf94ae305301e54"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
