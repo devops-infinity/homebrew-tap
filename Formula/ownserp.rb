@@ -5,25 +5,25 @@ class Ownserp < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/devops-infinity/ownserp/releases/download/v10.0.0/ownserp-aarch64-apple-darwin.tar.gz"
-      sha256 "7ebc2301d6da857f999c40181522e20aa5c9644585dc72968020c211b0480cba"
+      url "https://github.com/devops-infinity/ownserp/releases/download/v10.0.1/ownserp-aarch64-apple-darwin.tar.gz"
+      sha256 "b5df9b8ac5cf306fc8854a52ccd834bdbe5132d0f2eb2dbec11986b0a6f4ea9f"
     end
 
     on_intel do
-      url "https://github.com/devops-infinity/ownserp/releases/download/v10.0.0/ownserp-x86_64-apple-darwin.tar.gz"
-      sha256 "52358ba243bece383f8c325fa251368c120303d68b9b776a769c2a8702a5664f"
+      url "https://github.com/devops-infinity/ownserp/releases/download/v10.0.1/ownserp-x86_64-apple-darwin.tar.gz"
+      sha256 "f5c1590b8c1bab4f667de26e96eafb51125b201d3a3371d0656effdc4ac82306"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/devops-infinity/ownserp/releases/download/v10.0.0/ownserp-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "2239fc8bce8104ad8b8131ef4aa504e8113849ad022a40a6ebd1c83c48583455"
+      url "https://github.com/devops-infinity/ownserp/releases/download/v10.0.1/ownserp-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "85354665e4f3a67ccf9c8201b6d27ec431cee53998da3b2b7e0d79313b628366"
     end
 
     on_intel do
-      url "https://github.com/devops-infinity/ownserp/releases/download/v10.0.0/ownserp-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "3501e34cb93b6775fb28b005975519b24dfabeb09b844e01d79bc80503525e06"
+      url "https://github.com/devops-infinity/ownserp/releases/download/v10.0.1/ownserp-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "4611d8fad395518735d54fcaf2e44d23f182baa99e06838309714dfed0163ef3"
     end
   end
 
@@ -32,6 +32,6 @@ class Ownserp < Formula
   end
 
   test do
-    assert_match "OwnSERP 10.0.0", shell_output("#{bin}/ownserp --version")
+    assert_match "OwnSERP 10.0.1", shell_output("#{bin}/ownserp --version")
   end
 end
