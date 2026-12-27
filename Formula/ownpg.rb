@@ -1,25 +1,25 @@
 class Ownpg < Formula
   desc "OwnPG serves PostgreSQL DBA tools to AI clients over the Model Context Protocol, for the full life of a database"
   homepage "https://github.com/devops-infinity/ownpg-releases"
-  version "7.0.1"
+  version "8.0.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/devops-infinity/ownpg-releases/releases/download/v7.0.1/ownpg-aarch64-apple-darwin.tar.gz"
-      sha256 "4eefed0aac52627238a6e695278d6ccb7c3ffe209445369cf4235d4221e1fd8e"
+      url "https://github.com/devops-infinity/ownpg-releases/releases/download/v8.0.0/ownpg-aarch64-apple-darwin.tar.gz"
+      sha256 "ada6e94a8eb405dacaf00b8dbe6e9e830c612ed093e8ea8931cf1e55b2c775b1"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/devops-infinity/ownpg-releases/releases/download/v7.0.1/ownpg-x86_64-apple-darwin.tar.gz"
-      sha256 "ada0a658ba3f0b9f9fef44e3537e87b98673e6f4f12b0f0549f2f74dbefed18c"
+      url "https://github.com/devops-infinity/ownpg-releases/releases/download/v8.0.0/ownpg-x86_64-apple-darwin.tar.gz"
+      sha256 "7df6dd72b77277f9af1898a7815259c99b95be2e42eac7da9ca3f5687a23ef9b"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/devops-infinity/ownpg-releases/releases/download/v7.0.1/ownpg-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "1a550343ec0ae0c73c87d9c8c4da430dfc50b7b7fda568dc739b7d9bd9d4bff8"
+      url "https://github.com/devops-infinity/ownpg-releases/releases/download/v8.0.0/ownpg-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "bdbb9fdc008e7d1cfcf81a31a7df653767f2c9911e7dc0ec214d94df1dd36502"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/devops-infinity/ownpg-releases/releases/download/v7.0.1/ownpg-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "963add39da320840eec664737d9bf9c29bba463b4858864fea63f36bfbf3d1de"
+      url "https://github.com/devops-infinity/ownpg-releases/releases/download/v8.0.0/ownpg-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "6f501ece8878b1cac2f4edb742d6f3b319e1b540653cebad1a2eb7fbcc22367e"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
@@ -67,6 +67,11 @@ class Ownpg < Formula
     end
 
     install_binary_aliases!
+
+    bash_completion.install "completions/ownpg.bash" => "ownpg"
+    zsh_completion.install "completions/_ownpg"
+    fish_completion.install "completions/ownpg.fish"
+    man1.install Dir["man/*.1"]
 
     # Homebrew will automatically install these, so we don't need to do that
     doc_files = Dir["README.*", "readme.*", "LICENSE", "LICENSE.*", "CHANGELOG.*"]
